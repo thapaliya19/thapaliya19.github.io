@@ -1,0 +1,78 @@
+<section id="chiya-radio" lang="ne" aria-label="चिया चौतारी">
+  <div class="chiya-heading"><span>आफ्नै लय · आफ्नै भाका</span><span>चौतारी रेडियो</span></div>
+  <h2>चिया चौतारी</h2>
+  <p class="chiya-intro">चिया तातो छ। गफ हुँदै गर्छ। पहिला एउटा गीत सुनौँ न।</p>
+  <div class="chiya-machine">
+    <figure class="chiya-instruments">
+      <img src="{{ '/assets/img/nepali-instruments.svg' | relative_url }}" width="320" height="300" alt="सारङ्गी, बाँसुरी र मादलको चित्र">
+    </figure>
+    <div class="chiya-display" aria-live="polite" aria-atomic="true">
+      <span class="chiya-label">आजको सांगीतिक साथी</span>
+      <h3 class="chiya-title">{{ site.data.songs_ne[0].title }}</h3>
+      <p class="chiya-artist">{{ site.data.songs_ne[0].artist }}</p>
+      <div class="chiya-dial" aria-hidden="true"><span></span></div>
+      <p class="chiya-status" role="status">रेडियो तयार हुँदै छ…</p>
+    </div>
+  </div>
+  <div class="chiya-actions">
+    <button class="chiya-previous" type="button" aria-label="अघिल्लो गीत">अघिल्लो</button>
+    <button class="chiya-play" type="button" disabled>बजाऊ</button>
+    <button class="chiya-shuffle" type="button">अर्को गीत घुमाऊ</button>
+  </div>
+  <label class="chiya-volume">आवाज <input type="range" min="0" max="100" value="70" aria-label="आवाज" disabled><output>७०%</output></label>
+  <div class="chiya-video"><div id="chiya-youtube"></div></div>
+  <a class="chiya-listen" href="{{ site.data.songs_ne[0].link }}" target="_blank" rel="noopener noreferrer">YouTube मा खोलौँ</a>
+  <div class="chiya-tea">
+    <button class="chiya-pour" type="button">☕ चिया थपौँ</button>
+    <p class="chiya-message" aria-live="polite">पहिलो कप मेरो तर्फबाट!</p>
+  </div>
+</section>
+<style>
+#chiya-radio { color-scheme: light dark; --tea-paper: light-dark(#f4e6ce,#292018); --tea-ink: light-dark(#35271c,#f4e6ce); --tea-muted: light-dark(#70583f,#c9b69a); --tea-red: light-dark(#9b3928,#ffb09a); margin: 2rem 0; padding: clamp(20px,5vw,36px); background: var(--tea-paper); color: var(--tea-ink); border: 1px solid light-dark(#cdb797,#65513a); border-radius: 8px; font-family: 'Noto Sans Devanagari',system-ui,sans-serif; box-shadow: 0 6px 0 light-dark(#ddcaad,#100d09); }
+html.light #chiya-radio { color-scheme: light; } html.dark #chiya-radio { color-scheme: dark; }
+#chiya-radio * { box-sizing: border-box; }
+#chiya-radio .chiya-heading { display:flex; justify-content:space-between; align-items:center; color:var(--tea-muted); font-size:14px; letter-spacing:.04em; }
+#chiya-radio h2 { font-family:'Noto Serif Devanagari',serif; font-size:clamp(30px,6vw,44px); line-height:1.5; margin:8px 0; padding:0; border:0; color:var(--tea-ink); }
+#chiya-radio p { margin:0; line-height:1.8; font-size:16px; }
+#chiya-radio .chiya-intro { max-width:32em; }
+#chiya-radio .chiya-machine { display:grid; grid-template-columns:minmax(150px,.85fr) minmax(0,1.15fr); gap:24px; align-items:center; margin:26px 0; padding:24px; border:1px solid light-dark(#b8a080,#715b42); border-radius:10px; background:light-dark(#e5d0af,#382b1d); }
+
+#chiya-radio .chiya-label { font-size:14px; color:var(--tea-muted); }
+#chiya-radio h3 { font-size:26px; line-height:1.6; margin:6px 0 0; color:var(--tea-ink); }
+#chiya-radio .chiya-display { min-width:0; overflow-wrap:anywhere; }
+#chiya-radio .chiya-display { background:light-dark(#eee9cf,#191e16); padding:18px; border:2px inset light-dark(#b9ac88,#655c3c); border-radius:5px; }
+#chiya-radio .chiya-dial { position:relative; height:25px; margin:16px 0 10px; background:repeating-linear-gradient(90deg,var(--tea-muted) 0 1px,transparent 1px 10%); border-bottom:1px solid var(--tea-muted); }
+#chiya-radio .chiya-dial span { position:absolute; left:0; top:-4px; height:33px; width:3px; background:var(--tea-red); transition:left .25s; }
+#chiya-radio .chiya-status { font-size:14px; color:var(--tea-muted); }
+#chiya-radio .chiya-volume { display:flex; align-items:center; flex-wrap:wrap; gap:14px; margin:22px 0; font-size:16px; }
+#chiya-radio .chiya-volume input { flex:1; min-width:80px; accent-color:var(--tea-red); }
+#chiya-radio .chiya-volume output { min-width:3em; }
+#chiya-radio .chiya-play { border-radius:50%; min-width:72px; min-height:72px; background:var(--tea-ink); color:var(--tea-paper); box-shadow:inset 0 0 0 5px var(--tea-paper),0 3px 0 var(--tea-muted); }
+#chiya-radio .chiya-play:hover { background:var(--tea-muted); }
+#chiya-radio button:disabled { opacity:.55; cursor:wait; }
+#chiya-radio .chiya-actions { align-items:center; }
+#chiya-radio .chiya-video { margin:24px 0 18px; }
+#chiya-radio .chiya-video iframe { display:block; width:100%; min-height:200px; aspect-ratio:16/9; border:0; border-radius:8px; }
+@media(prefers-reduced-motion:reduce) { #chiya-radio .chiya-dial span { transition:none; } }
+#chiya-radio .chiya-actions { display:flex; flex-wrap:wrap; gap:12px; }
+#chiya-radio button,#chiya-radio .chiya-listen { font:inherit; font-size:16px; padding:11px 16px; border:1px solid var(--tea-muted); border-radius:6px; background:transparent; color:var(--tea-ink); text-decoration:none; cursor:pointer; min-height:44px; }
+#chiya-radio .chiya-listen { background:var(--tea-ink); color:var(--tea-paper); border-color:var(--tea-ink); }
+#chiya-radio button:hover { background:light-dark(#e5d0af,#382b1d); }
+#chiya-radio .chiya-tea { display:flex; flex-wrap:wrap; align-items:center; gap:14px; border-top:1px dashed light-dark(#b8a080,#715b42); padding-top:20px; margin-top:24px; }
+#chiya-radio .chiya-message { color:var(--tea-red); flex:1 1 170px; }
+#chiya-radio { position:relative; border-top:12px solid #8c302b; background-image:repeating-linear-gradient(0deg,transparent 0 5px,light-dark(#80572b08,#ebd2a008) 5px 6px); }
+#chiya-radio::before { content:""; display:block; height:12px; margin:-1px 0 22px; background:conic-gradient(from 45deg,#8c302b 0 25%,transparent 0 50%,#8c302b 0 75%,transparent 0) 0 0 / 16px 16px; opacity:.8; }
+#chiya-radio .chiya-heading { gap:16px; flex-wrap:wrap; }
+#chiya-radio .chiya-machine { padding:18px; gap:18px; background:light-dark(#ddc09a,#39291c); border:6px double light-dark(#956b42,#987347); border-radius:6px; }
+#chiya-radio .chiya-instruments { margin:0; min-width:0; text-align:center; }
+#chiya-radio .chiya-instruments img { display:block; width:100%; height:auto; max-width:320px; margin:auto; filter:drop-shadow(0 5px 3px #301b1315); }
+#chiya-radio .chiya-display { background:light-dark(#f5e8ca,#251d14); border:1px solid light-dark(#b18d5b,#856c48); box-shadow:inset 0 2px 8px #301b1315; }
+#chiya-radio .chiya-actions { justify-content:center; }
+#chiya-radio button.chiya-play { border:5px double #d2b180; border-radius:50%; min-width:82px; min-height:82px; color:#f9edda; background:radial-gradient(circle,#433026 0 48%,#794a30 50% 65%,#b48a56 67% 70%,#593625 72%); box-shadow:0 3px 0 #3a251b; }
+#chiya-radio button.chiya-play:hover { filter:brightness(1.15); }
+#chiya-radio button:focus-visible,#chiya-radio a:focus-visible,#chiya-radio input:focus-visible { outline:3px solid var(--tea-red); outline-offset:4px; }
+@media(max-width:540px) { #chiya-radio .chiya-machine { grid-template-columns:1fr; gap:16px; padding:14px; } #chiya-radio .chiya-instruments img { max-width:210px; } }
+
+</style>
+<script id="chiya-songs" type="application/json">{{ site.data.songs_ne | jsonify }}</script>
+<script src="{{ '/assets/js/chiya-radio.js' | relative_url }}" defer></script>
