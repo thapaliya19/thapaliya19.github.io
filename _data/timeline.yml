@@ -1,19 +1,19 @@
 # _data/timeline.yml
 # Career milestones shown in the timeline section on the homepage.
 # Each entry: year (string), body (markdown allowed).
-- year: "Nov, 2026"
+- year: "2026-11"
   body: "[GES](https://arxiv.org/abs/2512.21106) accepted to EACL 2027 (Main Conference)."
 
-- year: "Aug, 2026"
+- year: "2026-08"
   body: "[CANE](https://arxiv.org/abs/2605.27913) accepted to EMNLP 2026 (Findings)."
 
-- year: "June, 2026"
+- year: "2026-06"
   body: "Attended the Machine Learning Summer School 2026 at [Columbia University](https://cfe.columbia.edu/content/mlss2)."
 
-- year: "Jan, 2025"
+- year: "2025-01"
   body: "Joined [MINDS](https://chuxuzhang.github.io/Lab/lab_index.html) lab at [University of Connecticut](https://uconn.edu/). Advised by [Prof. Chuxu Zhang](https://chuxuzhang.github.io/)."
 
-- year: "Dec, 2024"
+- year: "2024-12"
   body: "Presented [TuneVLSeg](https://openaccess.thecvf.com/content/ACCV2024/html/Adhikari_TuneVLSeg_Prompt_Tuning_Benchmark_for_Vision-Language_Segmentation_Models_ACCV_2024_paper.html) at [ACCV 2024](https://openaccess.thecvf.com/ACCV2024)."
 
 - year: "2022–2024"

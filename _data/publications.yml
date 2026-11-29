@@ -1,10 +1,23 @@
 # _data/publications.yml
+- title: "UMAMI: A Multimodal Benchmark Dataset for Evidence-Grounded Dietary Decisions"
+  authors: '**Safal Thapaliya**, Jiatan Huang, Debapriya Chatterjee, Yanfang Ye, Chuxu Zhang'
+  year: 2026
+  venue: arXiv
+  link: "https://arxiv.org/abs/2611.31068"
+  pdf: "https://arxiv.org/pdf/2611.31068"
+  # Figure 2 from https://arxiv.org/pdf/2611.31068
+  image: /assets/img/publications/umami.webp
+  image_alt: "UMAMI dataset connecting food images, nutrient records, and intake histories to three dietary decision tasks"
+
 - title: "Semantic Refinement with LLMs for Graph Representations"
   authors: '**Safal Thapaliya**\*, Zehong Wang\*, Jiazheng Li, Ziming Li, Yanfang Ye, Chuxu Zhang'
   year: 2027
   venue: EACL
   link: "https://arxiv.org/abs/2512.21106"
   note: Main
+  # Figure 2 from https://arxiv.org/pdf/2512.21106
+  image: /assets/img/publications/ges.webp
+  image_alt: "Overview of graph exemplar-guided semantic refinement"
 
 - title: "Where LLM Annotators Fail: Label-Free Learning on Graphs with LLMs"
   authors: '**Safal Thapaliya**, Jiatan Huang,  Chuxu Zhang'
@@ -12,6 +25,9 @@
   venue: EMNLP
   link: https://arxiv.org/abs/2605.27913
   note: Findings
+  # Figure 2 from https://arxiv.org/pdf/2605.27913
+  image: /assets/img/publications/cane.webp
+  image_alt: "CANE pipeline from seed annotation to noise correction and training"
 
 - authors: Rabin Adhikari, **Safal Thapaliya**, Manish Dhakal, Bishesh Khanal
   year: 2024
@@ -19,12 +35,18 @@
   venue: ACCV 
   link: https://openaccess.thecvf.com/content/ACCV2024/html/Adhikari_TuneVLSeg_Prompt_Tuning_Benchmark_for_Vision-Language_Segmentation_Models_ACCV_2024_paper.html
   note: Oral
+  # Figure 2 from https://openaccess.thecvf.com/content/ACCV2024/papers/Adhikari_TuneVLSeg_Prompt_Tuning_Benchmark_for_Vision-Language_Segmentation_Models_ACCV_2024_paper.pdf
+  image: /assets/img/publications/tunevlseg.webp
+  image_alt: "Comparison of unimodal and multimodal prompt tuning methods"
 
 - authors: Manish Dhakal, Rabin Adhikari, **Safal Thapaliya**, Bishesh Khanal
   year: 2024
   title: "Vlsm-adapter: Finetuning vision-language segmentation efficiently with lightweight blocks"
   venue: MICCAI
   link: "https://link.springer.com/chapter/10.1007/978-3-031-72114-4_68"
+  # Figure 1 from https://arxiv.org/pdf/2405.06196
+  image: /assets/img/publications/vlsm.webp
+  image_alt: "VLSM-Adapter architecture and lightweight adapter blocks"
 
 - authors: Kanchan Poudel\*, Manish Dhakal\*, Prasiddha Bhandari\*, Rabin Adhikari\*, **Safal Thapaliya**\*, Bishesh Khanal
   year: 2024
@@ -32,12 +54,18 @@
   venue: MIDL
   note: Oral
   link: "https://openreview.net/forum?id=sN3sDKkGeN"
+  # Figure 1 from https://raw.githubusercontent.com/mlresearch/v250/main/assets/poudel24a/poudel24a.pdf
+  image: /assets/img/publications/medvlsm.webp
+  image_alt: "Vision-language segmentation architecture with image and text encoders"
 
 - authors: Suprim Nakarmi, Sanam Pudasaini, **Safal Thapaliya**, Pratima Upretee, Retina Shrestha, Basant Giri, Bhanu Bhakta Neupane, Bishesh Khanal
   year: 2024
   title: "Deep-learning assisted detection and quantification of (oo)cysts of Giardia and Cryptosporidium on smartphone microscopy images"
   venue: Machine Learning for Biomedical Imaging
   link: "https://www.melba-journal.org/papers/2024:014.html"
+  # Figure 2 from https://www.melba-journal.org/pdf/2024:014.pdf
+  image: /assets/img/publications/microscopy.webp
+  image_alt: "Smartphone microscopy training and inference workflow"
 
 # - authors: Rabin Adhikari\*, Manish Dhakal\*, **Safal Thapaliya**\*, Kanchan Poudel, Prasiddha Bhandari, Bishesh Khanal
 #   year: 2023

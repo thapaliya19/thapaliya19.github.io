@@ -661,22 +661,26 @@ footer .lang-btn {
   grid-template-columns: max-content 1fr;
   align-items: start;
   margin: 0.4em 0;
+  max-height: 15rem;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding-right: 0.6rem;
 }
 
 .tl-year {
-  padding: 1.1em 1.5rem 0.8em 0;
+  padding: 0.2rem 1rem 0.2rem 0;
   text-align: right;
   color: var(--muted);
   font-family: 'Roboto Mono', 'Menlo', 'Monaco', monospace;
   font-size: 0.82em;
   font-weight: 500;
-  line-height: 1.35;
+  line-height: 1.86;
   letter-spacing: 0.01em;
   white-space: nowrap;
 }
 
 .tl-body {
-  padding: 0.8em 0 0.8em 1.5rem;
+  padding: 0.2rem 0 0.2rem 1rem;
   border-left: 1px solid var(--rule);
   position: relative;
   font-size: 0.96em;
@@ -697,7 +701,7 @@ footer .lang-btn {
   content: "";
   position: absolute;
   left: -0.35rem;
-  top: 1.35em;
+  top: 0.65em;
   width: 0.6rem;
   height: 0.6rem;
   background: var(--bg);
@@ -777,9 +781,11 @@ html.dark .section-plain {
 }
 
 .pub-entry {
-  border-left: 2px solid var(--rule);
-  padding: 0.1em 0 0.15em 0.8em;
-  margin: 0.6em 0;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.4em 0;
+  margin: 0.8em 0;
   line-height: 1.45;
 }
 
@@ -896,4 +902,65 @@ html.dark .pub-venue {
 .contact-line a:hover {
   color: var(--fg);
   border-bottom-color: var(--rule);
+}
+
+/* Paper figures keep their full aspect ratio and original white background. */
+.pub-image-link { flex: 0 0 200px; }
+.pub-image { display: block; width: 100%; height: 125px; object-fit: contain; background: #fff; border: 1px solid var(--rule); border-radius: 4px; }
+.pub-details { min-width: 0; }
+.timeline:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 600px) {
+  .pub-entry { align-items: flex-start; gap: 0.8rem; }
+  .pub-image-link { flex-basis: 110px; }
+  .pub-image { height: 85px; }
+  .pub-venue { white-space: normal; }
+}
+@media (max-width: 380px) {
+  .pub-entry { flex-direction: column; }
+  .pub-image-link { flex-basis: auto; width: 180px; }
+  .pub-image { height: 112px; }
+}
+
+/* Homepage sections share a content column; only the news viewport is tinted. */
+.homepage {
+  background: #fff;
+  padding: 0 1.25rem;
+}
+html.dark .homepage { background: #14100a; }
+@media (prefers-color-scheme: dark) {
+  html:not(.light) .homepage { background: #14100a; }
+}
+.homepage .section {
+  max-width: 54rem;
+  margin: 0 auto;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.homepage .section-hero { padding: 2rem 0; border-bottom: none; }
+.homepage .section:last-child { border-bottom: none; }
+.homepage h2 {
+  margin: 0 0 1rem;
+  padding: 0;
+  border-bottom: none;
+  font-weight: 500;
+}
+.homepage .section > p:last-child { margin-bottom: 0; }
+.homepage .timeline {
+  background: var(--bg);
+  box-sizing: border-box;
+  padding: 0.5rem 0.75rem;
+  margin: 0;
+  column-gap: 1.25rem;
+}
+.homepage .tl-year {
+  padding: 0.2rem 0;
+  text-align: left;
+}
+.homepage .tl-body {
+  padding: 0.2rem 0;
+  border-left: none;
+}
+.homepage .tl-body::before { content: none; }
+@media (max-width: 600px) {
+  .homepage .timeline { column-gap: 0.75rem; }
 }
